@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tank Royale</title>
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body>
+    <div id="menuOverlay">
+      <div id="menuCard">
+        <div id="menuSun"></div>
+        <h1>TANK ROYALE</h1>
+        <p class="subtitle">Top-down 3D battle arena</p>
+        <input id="nicknameInput" maxlength="14" placeholder="Your nickname" />
+        <div class="menuButtons">
+          <button id="playOnlineBtn">Multiplayer</button>
+          <button id="playBotsBtn">Play With Bots</button>
+          <button id="exitBtn" class="ghost">Exit</button>
+        </div>
+        <p id="menuHint">WASD move, mouse aim, Space/LMB shoot</p>
+      </div>
+    </div>
+
+    <div id="hud">
+      <div id="title">TANK ROYALE</div>
+      <div id="status">Connecting...</div>
+      <div id="tips">WASD - move | Mouse - turret | SPACE/LMB - shoot</div>
+    </div>
+
+    <canvas id="minimap" width="180" height="180"></canvas>
+    <div id="winnerBanner" class="hidden"></div>
+
+    <script src="/socket.io/socket.io.js"></script>
+    <script type="module" src="/client.js"></script>
+  </body>
+</html>
